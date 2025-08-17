@@ -1,0 +1,2 @@
+- Copy file from 06_05_2024_fixGW
+- Add https to GW Master
